@@ -30,7 +30,7 @@ keyboard_shortcuts allows some functionality to be handled with the keyboard. It
 
 %prep
 
-%setup -q -n roundcube-plugin-roundcube_keyboard-shortcuts-%{version}
+%setup -q -n roundcube-plugin-keyboard_shortcuts-%{version}
 
 %build
 #perl createlinks
